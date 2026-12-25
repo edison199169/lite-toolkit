@@ -1,0 +1,32 @@
+{
+  "name": "lite-image-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "本地优先的图片压缩工具：Core / Studio / React / Vue / Plugins",
+  "workspaces": [
+    "packages/*",
+    "demos/*"
+  ],
+  "scripts": {
+    "dev:core": "npm run dev -w @lite-tool/demo-core",
+    "dev:react": "npm run dev -w @lite-tool/demo-react",
+    "dev:vue": "npm run dev -w @lite-tool/demo-vue",
+    "build:libs": "npm run build -w @lite-tool/core && npm run build -w @lite-tool/plugins && npm run build -w @lite-tool/studio && npm run build -w @lite-tool/react && npm run build -w @lite-tool/vue",
+    "build:demos": "npm run build -w @lite-tool/demo-core && npm run build -w @lite-tool/demo-react && npm run build -w @lite-tool/demo-vue",
+    "build": "npm run build:libs && npm run build:demos",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "preview:core": "npm run preview -w @lite-tool/demo-core",
+    "preview:react": "npm run preview -w @lite-tool/demo-react",
+    "preview:vue": "npm run preview -w @lite-tool/demo-vue"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.7",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
