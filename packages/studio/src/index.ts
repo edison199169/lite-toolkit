@@ -1,4 +1,4 @@
 export { createStudio } from './studio';
 export type { StudioOptions, StudioInstance } from './studio';
-export * from '@lite-tool/core';
-export * from '@lite-tool/plugins';
+export * from 'lite-toolkit-core';
+export * from 'lite-toolkit-plugins';

@@ -1,7 +1,7 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { LiteStudio } from '@lite-tool/react';
-import '@lite-tool/react/style.css';
+import { LiteStudio } from 'lite-toolkit-react';
+import 'lite-toolkit-react/style.css';
 
 function App() {
   return (

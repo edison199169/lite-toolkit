@@ -1,5 +1,5 @@
 {
-  "name": "@lite-tool/studio",
+  "name": "lite-toolkit-studio",
   "version": "1.0.0",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -26,8 +26,8 @@
     "dev": "tsup src/index.ts --format esm,cjs --dts --watch"
   },
   "dependencies": {
-    "@lite-tool/core": "^1.0.0",
-    "@lite-tool/plugins": "^1.0.0"
+    "lite-toolkit-core": "^1.0.0",
+    "lite-toolkit-plugins": "^1.0.0"
   },
   "devDependencies": {
     "copyfiles": "^2.4.1",

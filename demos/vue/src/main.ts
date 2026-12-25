@@ -1,5 +1,5 @@
 import { createApp } from 'vue';
 import App from './App.vue';
-import '@lite-tool/vue/style.css';
+import 'lite-toolkit-vue/style.css';
 
 createApp(App).mount('#app');

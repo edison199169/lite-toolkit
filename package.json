@@ -8,17 +8,17 @@
     "demos/*"
   ],
   "scripts": {
-    "dev:core": "npm run dev -w @lite-tool/demo-core",
-    "dev:react": "npm run dev -w @lite-tool/demo-react",
-    "dev:vue": "npm run dev -w @lite-tool/demo-vue",
-    "build:libs": "npm run build -w @lite-tool/core && npm run build -w @lite-tool/plugins && npm run build -w @lite-tool/studio && npm run build -w @lite-tool/react && npm run build -w @lite-tool/vue",
-    "build:demos": "npm run build -w @lite-tool/demo-core && npm run build -w @lite-tool/demo-react && npm run build -w @lite-tool/demo-vue",
+    "dev:core": "npm run dev -w lite-image-toolkit-demo-core",
+    "dev:react": "npm run dev -w lite-image-toolkit-demo-react",
+    "dev:vue": "npm run dev -w lite-image-toolkit-demo-vue",
+    "build:libs": "npm run build -w lite-toolkit-core && npm run build -w lite-toolkit-plugins && npm run build -w lite-toolkit-studio && npm run build -w lite-toolkit-react && npm run build -w lite-toolkit-vue",
+    "build:demos": "npm run build -w lite-image-toolkit-demo-core && npm run build -w lite-image-toolkit-demo-react && npm run build -w lite-image-toolkit-demo-vue",
     "build": "npm run build:libs && npm run build:demos",
     "test": "vitest run",
     "test:watch": "vitest",
-    "preview:core": "npm run preview -w @lite-tool/demo-core",
-    "preview:react": "npm run preview -w @lite-tool/demo-react",
-    "preview:vue": "npm run preview -w @lite-tool/demo-vue"
+    "preview:core": "npm run preview -w lite-image-toolkit-demo-core",
+    "preview:react": "npm run preview -w lite-image-toolkit-demo-react",
+    "preview:vue": "npm run preview -w lite-image-toolkit-demo-vue"
   },
   "devDependencies": {
     "jsdom": "^25.0.1",

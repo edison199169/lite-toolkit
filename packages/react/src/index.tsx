@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
-import { createStudio } from '@lite-tool/studio';
-import type { StudioInstance, StudioOptions } from '@lite-tool/studio';
+import { createStudio } from 'lite-toolkit-studio';
+import type { StudioInstance, StudioOptions } from 'lite-toolkit-studio';
 
 export interface LiteStudioReactProps extends StudioOptions {
   className?: string;
@@ -30,4 +30,4 @@ export function LiteStudio({ className, onReady, ...options }: LiteStudioReactPr
 }
 
 export { useImageCompressor } from './useImageCompressor';
-export * from '@lite-tool/studio';
+export * from 'lite-toolkit-studio';

@@ -1,5 +1,5 @@
-import { compressImage } from '@lite-tool/core';
-import type { CompressOptions, CompressResult, ImageJob } from '@lite-tool/core';
+import { compressImage } from 'lite-toolkit-core';
+import type { CompressOptions, CompressResult, ImageJob } from 'lite-toolkit-core';
 
 export interface LitePluginContext {
   file: File;

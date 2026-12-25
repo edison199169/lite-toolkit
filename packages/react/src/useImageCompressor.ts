@@ -1,8 +1,8 @@
 import { useCallback, useMemo, useRef, useState } from 'react';
-import { createJobs, summarizeJobs } from '@lite-tool/core';
-import type { BatchOptions, CompressOptions, ImageJob } from '@lite-tool/core';
-import { createPluginRunner } from '@lite-tool/plugins';
-import type { LitePlugin } from '@lite-tool/plugins';
+import { createJobs, summarizeJobs } from 'lite-toolkit-core';
+import type { BatchOptions, CompressOptions, ImageJob } from 'lite-toolkit-core';
+import { createPluginRunner } from 'lite-toolkit-plugins';
+import type { LitePlugin } from 'lite-toolkit-plugins';
 
 export interface UseImageCompressorOptions extends CompressOptions {
   plugins?: LitePlugin[];

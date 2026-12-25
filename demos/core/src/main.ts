@@ -1,7 +1,7 @@
-import '@lite-tool/studio/style.css';
-import { createStudio } from '@lite-tool/studio';
-import { analyticsPlugin, suffixPlugin } from '@lite-tool/plugins';
-import * as core from '@lite-tool/core';
+import 'lite-toolkit-studio/style.css';
+import { createStudio } from 'lite-toolkit-studio';
+import { analyticsPlugin, suffixPlugin } from 'lite-toolkit-plugins';
+import * as core from 'lite-toolkit-core';
 
 const app = document.querySelector<HTMLDivElement>('#app')!;
 

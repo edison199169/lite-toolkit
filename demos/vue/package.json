@@ -1,5 +1,5 @@
 {
-  "name": "@lite-tool/demo-vue",
+  "name": "lite-image-toolkit-demo-vue",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -9,10 +9,10 @@
     "preview": "vite preview --host 127.0.0.1 --port 4175"
   },
   "dependencies": {
-    "@lite-tool/core": "*",
-    "@lite-tool/plugins": "*",
-    "@lite-tool/studio": "*",
-    "@lite-tool/vue": "*",
+    "lite-toolkit-core": "*",
+    "lite-toolkit-plugins": "*",
+    "lite-toolkit-studio": "*",
+    "lite-toolkit-vue": "*",
     "vue": "^3.5.13"
   },
   "devDependencies": {

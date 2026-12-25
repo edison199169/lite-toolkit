@@ -67,28 +67,28 @@ jobs:
             }
           " "$VERSION"
 
-      - name: Publish @lite-tool/core
-        run: npm publish -w @lite-tool/core --access public --provenance
+      - name: Publish lite-toolkit-core
+        run: npm publish -w lite-toolkit-core --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      - name: Publish @lite-tool/plugins
-        run: npm publish -w @lite-tool/plugins --access public --provenance
+      - name: Publish lite-toolkit-plugins
+        run: npm publish -w lite-toolkit-plugins --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      - name: Publish @lite-tool/studio
-        run: npm publish -w @lite-tool/studio --access public --provenance
+      - name: Publish lite-toolkit-studio
+        run: npm publish -w lite-toolkit-studio --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      - name: Publish @lite-tool/react
-        run: npm publish -w @lite-tool/react --access public --provenance
+      - name: Publish lite-toolkit-react
+        run: npm publish -w lite-toolkit-react --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      - name: Publish @lite-tool/vue
-        run: npm publish -w @lite-tool/vue --access public --provenance
+      - name: Publish lite-toolkit-vue
+        run: npm publish -w lite-toolkit-vue --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 

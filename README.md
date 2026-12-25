@@ -23,11 +23,11 @@
 
 ```text
 packages/
-  core/      @lite-tool/core      压缩、格式、ZIP、批处理、主题、对比数学
-  plugins/   @lite-tool/plugins   插件运行时与内置插件
-  studio/    @lite-tool/studio    框架无关的完整 UI Studio
-  react/     @lite-tool/react     <LiteStudio /> + useImageCompressor
-  vue/       @lite-tool/vue       <LiteStudio /> Vue 组件
+  core/      lite-toolkit-core      压缩、格式、ZIP、批处理、主题、对比数学
+  plugins/   lite-toolkit-plugins   插件运行时与内置插件
+  studio/    lite-toolkit-studio    框架无关的完整 UI Studio
+  react/     lite-toolkit-react     <LiteStudio /> + useImageCompressor
+  vue/       lite-toolkit-vue       <LiteStudio /> Vue 组件
 demos/
   core/      原生 TypeScript + Studio + Plugins Demo（端口 4173）
   react/     React Demo（端口 4174）
@@ -65,9 +65,9 @@ npm run build:demos
 ## 在原生 TypeScript / JavaScript 中使用
 
 ```ts
-import '@lite-tool/studio/style.css';
-import { createStudio } from '@lite-tool/studio';
-import { analyticsPlugin, suffixPlugin } from '@lite-tool/plugins';
+import 'lite-toolkit-studio/style.css';
+import { createStudio } from 'lite-toolkit-studio';
+import { analyticsPlugin, suffixPlugin } from 'lite-toolkit-plugins';
 
 const studio = createStudio('#app', {
   theme: 'dark',
@@ -93,7 +93,7 @@ const studio = createStudio('#app', {
 只使用核心引擎，不加载 UI：
 
 ```ts
-import { compressImage, createZip, downloadBlob } from '@lite-tool/core';
+import { compressImage, createZip, downloadBlob } from 'lite-toolkit-core';
 
 const result = await compressImage(file, {
   mode: 'target',
@@ -113,8 +113,8 @@ downloadBlob(zip, 'images.zip');
 ## 在 React 中使用
 
 ```tsx
-import { LiteStudio } from '@lite-tool/react';
-import '@lite-tool/react/style.css';
+import { LiteStudio } from 'lite-toolkit-react';
+import 'lite-toolkit-react/style.css';
 
 export default function App() {
   return (
@@ -137,7 +137,7 @@ export default function App() {
 Headless Hook：
 
 ```tsx
-import { useImageCompressor } from '@lite-tool/react';
+import { useImageCompressor } from 'lite-toolkit-react';
 
 function Panel() {
   const { jobs, summary, addFiles, process, clear } = useImageCompressor({
@@ -162,8 +162,8 @@ function Panel() {
 
 ```vue
 <script setup lang="ts">
-import { LiteStudio } from '@lite-tool/vue';
-import '@lite-tool/vue/style.css';
+import { LiteStudio } from 'lite-toolkit-vue';
+import 'lite-toolkit-vue/style.css';
 
 const options = {
   mode: 'target' as const,
@@ -185,7 +185,7 @@ const options = {
 ## 插件 API
 
 ```ts
-import type { LitePlugin } from '@lite-tool/plugins';
+import type { LitePlugin } from 'lite-toolkit-plugins';
 
 const watermarkAuditPlugin: LitePlugin = {
   name: 'audit',
@@ -235,7 +235,7 @@ interface CompressOptions {
 ### 批处理
 
 ```ts
-import { createJobs, runJobs, summarizeJobs } from '@lite-tool/core';
+import { createJobs, runJobs, summarizeJobs } from 'lite-toolkit-core';
 
 const jobs = createJobs(fileList);
 await runJobs(jobs, { concurrency: 3 });
@@ -304,13 +304,13 @@ git push origin v1.0.0
 
 1. 在 npmjs.com 创建有发布权限的 Automation Token。
 2. GitHub 仓库 `Settings -> Secrets and variables -> Actions` 添加 `NPM_TOKEN`。
-3. 确认包名可用。当前 Scope 是 `@lite-tool`；如果你没有该 Scope，请全局替换为自己的 npm Scope，例如 `@your-name/lite-core`，并同步修改各 `package.json`、Demo 的依赖名和 Vite alias。
+3. 当前使用无 Scope 包名 `lite-toolkit-core`、`lite-toolkit-plugins`、`lite-toolkit-studio`、`lite-toolkit-react`、`lite-toolkit-vue`；发布前请确认这些名称在 npm 上仍可用。
 4. 如使用 npm Trusted Publishing，可将 `NODE_AUTH_TOKEN` 替换为 GitHub Actions OIDC 信任配置；workflow 已声明 `id-token: write`。
 
 版本发布前统一修改五个包的版本：
 
 ```bash
-npm version patch -w @lite-tool/core -w @lite-tool/plugins -w @lite-tool/studio -w @lite-tool/react -w @lite-tool/vue
+npm version patch -w lite-toolkit-core -w lite-toolkit-plugins -w lite-toolkit-studio -w lite-toolkit-react -w lite-toolkit-vue
 ```
 
 然后提交 `package-lock.json` 变更，再打 Tag。

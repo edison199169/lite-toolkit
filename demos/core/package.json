@@ -1,5 +1,5 @@
 {
-  "name": "@lite-tool/demo-core",
+  "name": "lite-image-toolkit-demo-core",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -9,9 +9,9 @@
     "preview": "vite preview --host 127.0.0.1 --port 4173"
   },
   "dependencies": {
-    "@lite-tool/core": "*",
-    "@lite-tool/plugins": "*",
-    "@lite-tool/studio": "*"
+    "lite-toolkit-core": "*",
+    "lite-toolkit-plugins": "*",
+    "lite-toolkit-studio": "*"
   },
   "devDependencies": {
     "vite": "^6.0.7"

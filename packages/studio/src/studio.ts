@@ -10,10 +10,10 @@ import {
   summarizeJobs,
   uid,
   watchSystemTheme
-} from '@lite-tool/core';
-import type { CompressOptions, ImageJob, OutputFormat, ResolvedTheme, ThemeMode } from '@lite-tool/core';
-import { createPluginRunner } from '@lite-tool/plugins';
-import type { LitePlugin, PluginRunner } from '@lite-tool/plugins';
+} from 'lite-toolkit-core';
+import type { CompressOptions, ImageJob, OutputFormat, ResolvedTheme, ThemeMode } from 'lite-toolkit-core';
+import { createPluginRunner } from 'lite-toolkit-plugins';
+import type { LitePlugin, PluginRunner } from 'lite-toolkit-plugins';
 
 export interface StudioOptions {
   title?: string;

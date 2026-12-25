@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { LiteStudio } from '@lite-tool/vue';
+import { LiteStudio } from 'lite-toolkit-vue';
 </script>
 
 <template>

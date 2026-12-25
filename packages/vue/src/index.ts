@@ -1,7 +1,7 @@
 import { defineComponent, h, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import type { PropType } from 'vue';
-import { createStudio } from '@lite-tool/studio';
-import type { StudioInstance, StudioOptions } from '@lite-tool/studio';
+import { createStudio } from 'lite-toolkit-studio';
+import type { StudioInstance, StudioOptions } from 'lite-toolkit-studio';
 
 export const LiteStudio = defineComponent({
   name: 'LiteStudio',
@@ -57,4 +57,4 @@ export function useImageCompressor() {
   };
 }
 
-export * from '@lite-tool/studio';
+export * from 'lite-toolkit-studio';
