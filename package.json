@@ -1,6 +1,6 @@
 {
   "name": "lite-image-toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "本地优先的图片压缩工具：Core / Studio / React / Vue / Plugins",
   "workspaces": [
